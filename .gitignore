@@ -1,0 +1,21 @@
+# Private lab data: never commit
+private/*
+!private/README.md
+*.private.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Node (if ever used)
+node_modules/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
