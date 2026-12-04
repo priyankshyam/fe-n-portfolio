@@ -14,7 +14,7 @@
 - Every page links `docs/style.css` and loads Archivo 800 and Inter from Google Fonts. Put shared styles there, not inline.
 - Light theme by default; dark theme follows the visitor's system setting using the dark background above.
 - Voice: first person, plain and short. Explain the science for a curious non-specialist, without hype.
-- Write Fe<sub>16</sub>N<sub>2</sub> with subscripts in HTML.
+- Name the phase α″-Fe16N2 (alpha double prime, U+2033). In HTML write `<span class="chem">α″-Fe<sub>16</sub>N<sub>2</sub></span>` so it never breaks across lines.
 - Never invent personal details (bio, affiliation, links). Leave a visible placeholder and a `TODO(Priyank)` comment instead.
 - Every page works on a phone and respects `prefers-reduced-motion`.
 - Pages that are not built yet get a short "Coming soon" stub so links never 404.
