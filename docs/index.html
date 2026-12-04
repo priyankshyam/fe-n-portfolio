@@ -3,23 +3,83 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fe-N Portfolio</title>
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1117);--ink:light-dark(#161a20,#e8ebf0);--red:light-dark(#d7262e,#ff5a60);--blue:light-dark(#1f5fd1,#5b93ff)}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;padding:48px 16px;border-top:6px solid var(--red)}
-main{max-width:680px;margin:0 auto}
-h1{font-size:40px;line-height:1.1;margin:0 0 12px}
-a{color:var(--blue)}
-</style>
+<title>Fe-N Portfolio | Rare-earth-free magnets</title>
+<meta name="description" content="Notes, a literature map and a synthesis planner for iron nitride (Fe16N2) magnets, a rare-earth-free candidate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Inter:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-<h1>Fe-N Portfolio</h1>
-<p>An open literature map and synthesis planner for iron nitride magnets. Coming soon.</p>
-<ul>
-<li><a href="map/">Literature map</a></li>
-<li><a href="planner/">Synthesis planner</a></li>
-</ul>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true"><i></i><i></i></span>Fe<span>-</span>N Portfolio</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#research">Research</a>
+      <a href="#tools">Tools</a>
+      <a href="#notes">Notes</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <p class="kicker">Materials science notebook</p>
+    <h1>Making magnets without rare earths</h1>
+    <p class="lede">I work on iron nitride, Fe<sub>16</sub>N<sub>2</sub>, a permanent magnet candidate built from iron and nitrogen. This site collects what the published literature says about making it, and the tools I am building to plan the next experiment.</p>
+  </section>
+
+  <section id="research">
+    <h2>The research</h2>
+    <p>Most high-performance permanent magnets rely on rare-earth elements, which are costly and concentrated in a few supply chains. Fe<sub>16</sub>N<sub>2</sub> uses only iron and nitrogen, which makes it an attractive alternative.</p>
+    <p>The hard part is synthesis. Fe<sub>16</sub>N<sub>2</sub> is metastable and decomposes below about 200&nbsp;°C, so the processing window is narrow and many routes end up with mixed phases. Mapping which conditions have been tried, and which have not, is the first step toward a better recipe.</p>
+  </section>
+
+  <section id="tools">
+    <h2>Tools in progress</h2>
+    <div class="cards">
+      <a class="card" href="map/">
+        <span class="badge">Coming soon</span>
+        <h3>Literature map</h3>
+        <p>Every Fe-N paper I can find, with reported magnetization, coercivity and synthesis conditions, each value linked to its DOI.</p>
+      </a>
+      <a class="card" href="planner/">
+        <span class="badge">Coming soon</span>
+        <h3>Synthesis planner</h3>
+        <p>A Bayesian optimization planner that runs in your browser and suggests which conditions to try next.</p>
+      </a>
+    </div>
+  </section>
+
+  <section id="notes">
+    <h2>Notes</h2>
+    <ul class="posts">
+      <li><span class="todo">First post coming soon.</span></li>
+    </ul>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <!-- TODO(Priyank): replace with your bio: role, institution, one line on your background. -->
+    <p class="todo">Bio coming soon.</p>
+  </section>
+
 </main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="links">
+      <!-- TODO(Priyank): add real URLs, then delete the "to add" labels. -->
+      <a href="#" aria-disabled="true">LinkedIn (to add)</a>
+      <a href="#" aria-disabled="true">Google Scholar (to add)</a>
+      <a href="https://github.com/priyankshyam/fe-n-portfolio">GitHub</a>
+    </div>
+    <p>Units on this site: magnetization in emu/g and coercivity in kOe, with SI in brackets. Values are only shown when a paper reports them.</p>
+  </div>
+</footer>
+
 </body>
 </html>

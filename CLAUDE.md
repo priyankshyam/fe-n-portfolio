@@ -8,3 +8,13 @@
 - The site is plain HTML, CSS and JavaScript in `docs/`. No build step, no server.
 - Never read, copy or commit anything from `private/`. Unpublished lab data stays on the owner's machine.
 - Propose a plan before writing code. Keep each pull request to one feature.
+
+## Site style
+
+- Every page links `docs/style.css` and loads Archivo 800 and Inter from Google Fonts. Put shared styles there, not inline.
+- Light theme by default; dark theme follows the visitor's system setting using the dark background above.
+- Voice: first person, plain and short. Explain the science for a curious non-specialist, without hype.
+- Write Fe<sub>16</sub>N<sub>2</sub> with subscripts in HTML.
+- Never invent personal details (bio, affiliation, links). Leave a visible placeholder and a `TODO(Priyank)` comment instead.
+- Every page works on a phone and respects `prefers-reduced-motion`.
+- Pages that are not built yet get a short "Coming soon" stub so links never 404.
