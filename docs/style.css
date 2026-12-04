@@ -49,6 +49,7 @@ h3 { font-size: 1.15rem; }
 
 p { margin: 0 0 1em; }
 sub, sup { line-height: 0; }
+.chem { white-space: nowrap; }
 
 a { color: var(--blue); text-underline-offset: 0.15em; }
 a:hover { color: var(--red); }
